@@ -8,6 +8,16 @@ Notebooks abertos da comunidade **Ciência de Dados e Saúde Pública com Python
 | :--- | :--- |
 | [01_desbalanceamento_de_classes](notebooks/01_desbalanceamento_de_classes.ipynb) | Por que olhar além da acurácia em desfechos raros (dados sintéticos) |
 
+## Reprodutibilidade
+
+Cada notebook é executado do zero duas vezes antes de ser publicado, com semente fixa, e precisa produzir as mesmas saídas nas duas execuções. As versões das bibliotecas estão em [requirements.txt](requirements.txt) e são impressas na primeira célula de código. Para instalar: `pip install -r requirements.txt`.
+
+## Erratas
+
+| Data | Notebook | Correção |
+| :--- | :--- | :--- |
+| 15/12/2026 | 01_desbalanceamento_de_classes | O limiar de decisão passou a ser escolhido por validação cruzada no treino, e não mais comparando limiares no conjunto de teste. Entraram também o intervalo de confiança da PR-AUC por bootstrap, a célula de versões e a seção de limitações. Os números do conjunto de teste não mudaram. |
+
 ## Como citar e compartilhar
 
 Ao reutilizar, adaptar ou compartilhar qualquer material deste repositório, cite a comunidade e o autor e mantenha o aviso presente em cada notebook.
