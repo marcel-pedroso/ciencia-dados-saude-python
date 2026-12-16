@@ -7,6 +7,7 @@ Notebooks abertos da comunidade **Ciência de Dados e Saúde Pública com Python
 | Notebook | Tema |
 | :--- | :--- |
 | [01_desbalanceamento_de_classes](notebooks/01_desbalanceamento_de_classes.ipynb) | Por que olhar além da acurácia em desfechos raros (dados sintéticos) |
+| [02_sim_primeiro_notebook](notebooks/02_sim_primeiro_notebook.ipynb) | Seu primeiro notebook com o SIM: leitura oficial do DATASUS (RJ, 2024), dicionário e exploração inicial |
 
 ## Reprodutibilidade
 
