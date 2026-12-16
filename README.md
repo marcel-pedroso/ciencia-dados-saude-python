@@ -4,11 +4,11 @@ Notebooks abertos da comunidade **Ciência de Dados e Saúde Pública com Python
 
 ## Notebooks
 
-| Notebook | Tema |
-| :--- | :--- |
-| [01_desbalanceamento_de_classes](notebooks/01_desbalanceamento_de_classes.ipynb) | Por que olhar além da acurácia em desfechos raros (dados sintéticos) |
-| [02_sim_primeiro_notebook](notebooks/02_sim_primeiro_notebook.ipynb) | Seu primeiro notebook com o SIM: leitura oficial do DATASUS (RJ, 2024), dicionário e exploração inicial |
-| [03_completude_sinasc](notebooks/03_completude_sinasc.ipynb) | Completude no SINASC com pandas: brancos, códigos de ignorado e evolução por ano e UF (DATASUS, 2020 a 2024) |
+| Notebook | Colab | Tema |
+| :--- | :---: | :--- |
+| [01_desbalanceamento_de_classes](notebooks/01_desbalanceamento_de_classes.ipynb) | [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/marcel-pedroso/ciencia-dados-saude-python/blob/main/notebooks/01_desbalanceamento_de_classes.ipynb) | Por que olhar além da acurácia em desfechos raros (dados sintéticos) |
+| [02_sim_primeiro_notebook](notebooks/02_sim_primeiro_notebook.ipynb) | [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/marcel-pedroso/ciencia-dados-saude-python/blob/main/notebooks/02_sim_primeiro_notebook.ipynb) | Seu primeiro notebook com o SIM: leitura oficial do DATASUS (RJ, 2024), dicionário e exploração inicial |
+| [03_completude_sinasc](notebooks/03_completude_sinasc.ipynb) | [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/marcel-pedroso/ciencia-dados-saude-python/blob/main/notebooks/03_completude_sinasc.ipynb) | Completude no SINASC com pandas: brancos, códigos de ignorado e evolução por ano e UF (DATASUS, 2020 a 2024) |
 
 ## Reprodutibilidade
 
