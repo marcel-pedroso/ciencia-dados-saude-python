@@ -1,0 +1,6 @@
+dados_sinasc/
+dados_sim/
+*.dbc
+*.dbf
+__pycache__/
+.ipynb_checkpoints/
