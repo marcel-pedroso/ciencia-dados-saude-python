@@ -1,6 +1,8 @@
 dados_sinasc/
 dados_sim/
+dados_pns/
 *.dbc
 *.dbf
+*.zip
 __pycache__/
 .ipynb_checkpoints/
